@@ -5,6 +5,7 @@ My editor and terminal config for macOS.
 | Folder | What | Lives at |
 |---|---|---|
 | [`nvim/`](nvim) | Neovim, built on [LazyVim](https://lazyvim.github.io) | `~/.config/nvim` (symlink) |
+| [`rex/`](rex) | Rex terminal key bindings | `~/.config/rex/init.lua` (symlink) |
 | [`ghostty/`](ghostty) | Ghostty terminal | `~/.config/ghostty/config` |
 | [`vscode/`](vscode) | VS Code / Cursor settings | `~/Library/Application Support/{Code,Cursor}/User/settings.json` |
 
@@ -142,6 +143,21 @@ Restart Neovim and its language server installs automatically. Re-running
 `install.sh` will also pick it up.
 
 ---
+
+## Rex
+
+Key bindings (same `cmd+s` prefix as Ghostty). Theme and font are set in the
+Rex app's settings, not here. Set the font to `JetBrainsMono Nerd Font Mono`
+for Neovim icons.
+
+```sh
+mkdir -p ~/.config/rex
+mv ~/.config/rex/init.lua ~/.config/rex/init.lua.bak 2>/dev/null   # back up any existing config
+ln -s ~/Developer/dj-labs/engineering/dotfiles/rex/init.lua ~/.config/rex/init.lua
+rex config check    # should report 16 bindings
+```
+
+Reload with `cmd+s` then `r`.
 
 ## Ghostty
 
