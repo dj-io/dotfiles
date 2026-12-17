@@ -7,10 +7,14 @@ cursor-style = block
 shell-integration-features = no-cursor
 # cursor-style-blink = false
 macos-titlebar-style = transparent
+macos-icon = "custom-style"
+macos-icon-frame = "plastic"
+macos-icon-ghost-color = "#FDFDFD"
+macos-icon-screen-color = "#0F0F0F"
 
 
 # font
-font-style = Fira Code
+font-family = JetBrainsMono Nerd Font Mono
 font-size = 14
 
 # key-bindings (super = cmd)
